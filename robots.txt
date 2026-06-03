@@ -1,0 +1,11 @@
+# robots.txt — SanJoseLaundry.com
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://sanjoselaundry.com/sitemap.xml
+
+# Block common junk paths
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.log$
